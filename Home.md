@@ -8,6 +8,6 @@ Para instalar o projeto, você precisará seguir os seguintes passos:
 1. Clone o repositório:
 
 ```bash
-git clone [https://github.com/](https://github.com/)AnaKarineBC/Projeto-avalia-o-2-bimestre.git
+git clone https://github.com/AnaKarineBC/Projeto-avalia-o-2-bimestre.git
 
 
